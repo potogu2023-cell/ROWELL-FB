@@ -1,0 +1,39 @@
+{
+  "date": "YYYY-MM-DD",
+  "generated_by": "comet",
+  "version": "1.0",
+  "posts": [
+    {
+      "id": 1,
+      "type": "article",
+      "text": "Full post content with emojis and hashtags...\n\n#HPLC #AnalyticalChemistry #Chromatography #RowellHPLC",
+      "image_prompt": "Professional HPLC laboratory scene showing chromatography equipment, clean modern lab environment, blue and white color scheme, photorealistic",
+      "article_url": "https://www.rowellhplc.com/learning/article-slug",
+      "article_title": "Article Title Here"
+    },
+    {
+      "id": 2,
+      "type": "article",
+      "text": "Full post content...\n\n#HPLC #FoodSafety #RowellHPLC",
+      "image_prompt": "HPLC food safety testing laboratory, scientist analyzing samples...",
+      "article_url": "https://www.rowellhplc.com/learning/article-slug-2",
+      "article_title": "Article Title 2"
+    },
+    {
+      "id": 3,
+      "type": "article",
+      "text": "Full post content...\n\n#HPLC #PharmaceuticalAnalysis #RowellHPLC",
+      "image_prompt": "Pharmaceutical HPLC analysis laboratory...",
+      "article_url": "https://www.rowellhplc.com/learning/article-slug-3",
+      "article_title": "Article Title 3"
+    },
+    {
+      "id": 4,
+      "type": "hot_topic",
+      "text": "Hot topic post content with CTA question...\n\nWhat do you think? Drop your thoughts below! 👇\n\n#HPLC #FoodSafety #GlobalNews #RowellHPLC",
+      "image_prompt": "Global food safety inspection scene, HPLC testing equipment...",
+      "hot_topic_source": "WHO / FDA / Reuters / etc.",
+      "hot_topic_title": "Global Hot Topic Event Title"
+    }
+  ]
+}

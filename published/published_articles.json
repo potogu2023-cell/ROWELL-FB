@@ -1,0 +1,37 @@
+{
+  "last_updated": "2026-05-15",
+  "total_posts_published": 4,
+  "published": [
+    {
+      "date": "2026-03-16",
+      "post_id": 1,
+      "type": "article",
+      "article_url": "https://www.rowellhplc.com/learning/hplc-peak-tailing-troubleshooting",
+      "article_title": "HPLC Peak Tailing: Causes, Diagnosis & Solutions",
+      "status": "published"
+    },
+    {
+      "date": "2026-03-16",
+      "post_id": 2,
+      "type": "article",
+      "article_url": "https://www.rowellhplc.com/learning/literature/glycosylated-mycotoxins-a-hidden-enemy",
+      "article_title": "Glycosylated Mycotoxins: A Hidden Enemy",
+      "status": "published"
+    },
+    {
+      "date": "2026-03-16",
+      "post_id": 3,
+      "type": "article",
+      "article_url": "https://www.rowellhplc.com/learning/literature/migration-of-bisphenol-a-from-commercially-available-pacifiers-hplc-fld-analysis",
+      "article_title": "Migration of Bisphenol A from Pacifiers: HPLC-FLD Analysis",
+      "status": "published"
+    },
+    {
+      "date": "2026-03-16",
+      "post_id": 4,
+      "type": "hot_topic",
+      "hot_topic_title": "Pakistan Food Safety Authorities Ramp Up HPLC-Powered Inspections",
+      "status": "published"
+    }
+  ]
+}
